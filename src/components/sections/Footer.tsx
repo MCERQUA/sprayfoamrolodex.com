@@ -1,4 +1,4 @@
-import { Phone, Mail, MapPin } from "lucide-react";
+import { MapPin } from "lucide-react";
 import Link from "next/link";
 import { site } from "@/lib/site";
 
@@ -27,14 +27,6 @@ export function Footer() {
               crews, suppliers, and trainers. Post your info and let people find you.
             </p>
             <div className="mt-6 space-y-3">
-              <a href={`tel:${site.phoneDigits}`} className="flex items-center gap-2 text-sm text-ink-foreground/80 hover:text-white transition-colors">
-                <Phone className="w-4 h-4 text-accent" />
-                {site.phone}
-              </a>
-              <a href={`mailto:${site.email}`} className="flex items-center gap-2 text-sm text-ink-foreground/80 hover:text-white transition-colors">
-                <Mail className="w-4 h-4 text-accent" />
-                {site.email}
-              </a>
               <p className="flex items-start gap-2 text-sm text-ink-foreground/80">
                 <MapPin className="w-4 h-4 text-accent mt-0.5 shrink-0" />
                 {site.addressFull}

@@ -3,9 +3,6 @@ export const site = {
   tagline: "The Spray Foam Industry's Free Contact Directory",
   domain: "sprayfoamrolodex.com",
   url: "https://www.sprayfoamrolodex.com",
-  phone: "844-967-5247",
-  phoneDigits: "+18449675247",
-  email: "josh@contractorschoiceagency.com",
   address: {
     street: "12220 E Riggs Rd",
     city: "Chandler",

@@ -31,7 +31,7 @@ export default function TermsPage() {
               on this site.
             </p>
             <h2>Contact</h2>
-            <p>Questions about these terms can be directed to {site.email} or {site.phone}.</p>
+            <p>Questions about these terms can be directed through our contact page.</p>
           </div>
         </div>
       </section>
